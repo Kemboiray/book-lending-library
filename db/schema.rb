@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_04_22_164705) do
+ActiveRecord::Schema[8.0].define(version: 2025_04_27_130444) do
   create_table "active_storage_attachments", force: :cascade do |t|
     t.string "name", null: false
     t.string "record_type", null: false
@@ -46,7 +46,9 @@ ActiveRecord::Schema[8.0].define(version: 2025_04_22_164705) do
     t.text "description"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.integer "inventory_count", default: 0, null: false
     t.index ["isbn"], name: "index_books_on_isbn", unique: true
+    t.check_constraint "inventory_count >= 0", name: "check_books_inventory_count_non_negative"
   end
 
   create_table "borrowings", force: :cascade do |t|

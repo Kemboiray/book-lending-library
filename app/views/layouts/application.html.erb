@@ -23,7 +23,14 @@
   </head>
 
   <body>
-    <main class="container mx-auto mt-28 px-5 flex">
+    <nav class="container mx-auto mt-5 px-5 flex justify-between">
+      <div class="flex gap-5"><%= link_to "Home", root_path %>
+        <%= button_to "Log out", session_path, method: :delete if authenticated? %>
+        <%= link_to "Log in", new_session_path unless authenticated? %>
+      </div>
+      <%= Current.user&.role if authenticated? %>
+    </nav>
+    <main class="container mx-auto mt-14 px-5 flex">
       <%= yield %>
     </main>
   </body>

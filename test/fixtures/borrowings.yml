@@ -1,15 +1,16 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
 one:
-  user: one
-  book: one
+  id: 1
+  user_id: 2
+  book_id: 1
   borrowed_at: 2025-04-21 21:46:49
-  due_date: 2025-04-21
+  due_date: 2025-05-05
   returned_at: 2025-04-21 21:46:49
 
 two:
-  user: two
-  book: two
+  id: 2
+  user_id: 2
+  book_id: 2
   borrowed_at: 2025-04-21 21:46:49
-  due_date: 2025-04-21
-  returned_at: 2025-04-21 21:46:49
+  due_date: 2025-05-05

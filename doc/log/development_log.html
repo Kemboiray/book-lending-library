@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>development.log - RDoc Documentation</title>
+
+  <meta name="keywords" content="ruby,documentation,development.log">
+  <meta name="description" content="development.log: InternalMetadata Load (0. FROM &quot;ar_internal_metadata&quot; WHERE &quot;ar_internal_metadata&quot;.">
+
+<script type="text/javascript">
+  var rdoc_rel_prefix = "../";
+  var index_rel_prefix = "../";
+</script>
+
+<script src="../js/navigation.js" defer></script>
+<script src="../js/search.js" defer></script>
+<script src="../js/search_index.js" defer></script>
+<script src="../js/searcher.js" defer></script>
+<script src="../js/darkfish.js" defer></script>
+
+<link href="../css/fonts.css" rel="stylesheet">
+<link href="../css/rdoc.css" rel="stylesheet">
+
+
+<body id="top" role="document" class="file">
+<div id="navigation-toggle" role="button" tabindex="0" aria-label="Toggle sidebar" aria-expanded="true" aria-controls="navigation">
+  <span aria-hidden="true">&#9776;</span>
+</div>
+
+
+<nav id="navigation" role="navigation">
+  <div id="project-navigation">
+    <div id="home-section" role="region" title="Quick navigation" class="nav-section">
+  <h2>
+    <a href="../index.html" rel="home">Home</a>
+  </h2>
+
+  <div id="table-of-contents-navigation">
+    <a href="../table_of_contents.html#pages">Pages</a>
+    <a href="../table_of_contents.html#classes">Classes</a>
+    <a href="../table_of_contents.html#methods">Methods</a>
+  </div>
+</div>
+
+    <div id="search-section" role="search" class="project-section initially-hidden">
+  <form action="#" method="get" accept-charset="utf-8">
+    <div id="search-field-wrapper">
+      <input id="search-field" role="combobox" aria-label="Search"
+             aria-autocomplete="list" aria-controls="search-results"
+             type="text" name="search" placeholder="Search (/) for a class, method, ..." spellcheck="false"
+             title="Type to search, Up and Down to navigate, Enter to load">
+    </div>
+
+    <ul id="search-results" aria-label="Search Results"
+        aria-busy="false" aria-expanded="false"
+        aria-atomic="false" class="initially-hidden"></ul>
+  </form>
+</div>
+
+  </div>
+
+  
+  
+<div id="fileindex-section" class="nav-section">
+  <h3>Pages</h3>
+
+  <ul class="link-list">
+    <li><a href="../Dockerfile.html">Dockerfile</a>
+    <li><a href="../Gemfile.html">Gemfile</a>
+    <li><a href="../Gemfile_lock.html">Gemfile.lock</a>
+    <li><a href="../Procfile_dev.html">Procfile.dev</a>
+    <li><a href="../README_md.html">README</a>
+    <li><a href="../Rakefile.html">Rakefile</a>
+    <li><details><summary>app</summary>
+    <ul class="link-list">
+      <li><a href="../app/assets/builds/tailwind_css.html">tailwind.css</a>
+      <li><a href="../app/assets/stylesheets/application_css.html">application.css</a>
+      <li><a href="../app/assets/tailwind/application_css.html">application.css</a>
+      <li><a href="../app/javascript/application_js.html">application.js</a>
+      <li><a href="../app/javascript/controllers/application_js.html">application.js</a>
+      <li><a href="../app/javascript/controllers/hello_controller_js.html">hello_controller.js</a>
+      <li><a href="../app/javascript/controllers/index_js.html">index.js</a>
+      <li><a href="../app/views/books/_book_json_jbuilder.html">_book.json.jbuilder</a>
+      <li><a href="../app/views/books/index_json_jbuilder.html">index.json.jbuilder</a>
+      <li><a href="../app/views/books/show_json_jbuilder.html">show.json.jbuilder</a>
+      <li><a href="../app/views/pwa/service-worker_js.html">service-worker.js</a>
+    </ul></details>
+    <li><details><summary>bin</summary>
+    <ul class="link-list">
+      <li><a href="../bin/dev.html">dev</a>
+      <li><a href="../bin/docker-entrypoint.html">docker-entrypoint</a>
+    </ul></details>
+    <li><a href="../config_ru.html">config.ru</a>
+    <li><details><summary>config</summary>
+    <ul class="link-list">
+      <li><a href="../config/credentials_yml_enc.html">credentials.yml.enc</a>
+      <li><a href="../config/master_key.html">master.key</a>
+    </ul></details>
+    <li><a href="../log/development_log.html">development.log</a>
+    <li><a href="../mise_toml.html">mise.toml</a>
+    <li><details><summary>public</summary>
+    <ul class="link-list">
+      <li><a href="../public/400_html.html">400.html</a>
+      <li><a href="../public/404_html.html">404.html</a>
+      <li><a href="../public/406-unsupported-browser_html.html">406-unsupported-browser.html</a>
+      <li><a href="../public/422_html.html">422.html</a>
+      <li><a href="../public/500_html.html">500.html</a>
+      <li><a href="../public/robots_txt.html">robots</a>
+    </ul></details>
+    <li><details><summary>tmp</summary>
+    <ul class="link-list">
+      <li><a href="../tmp/pids/server_pid.html">server.pid</a>
+      <li><a href="../tmp/restart_txt.html">restart</a>
+    </ul></details>
+  </ul>
+</div>
+
+
+  <footer id="validator-badges" role="contentinfo">
+  <p><a href="https://validator.w3.org/check/referer">Validate</a>
+  <p>Generated by <a href="https://ruby.github.io/rdoc/">RDoc</a> 6.13.1.
+  <p>Based on <a href="http://deveiate.org/projects/Darkfish-RDoc/">Darkfish</a> by <a href="http://deveiate.org">Michael Granger</a>.
+</footer>
+
+</nav>
+
+<main role="main" aria-label="Page log/development.log">
+
+<pre>[1m[35m (21.6ms)[0m  [1m[35mCREATE TABLE &quot;schema_migrations&quot; (&quot;version&quot; varchar NOT NULL PRIMARY KEY) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.3ms)[0m  [1m[35mCREATE TABLE &quot;ar_internal_metadata&quot; (&quot;key&quot; varchar NOT NULL PRIMARY KEY, &quot;value&quot; varchar, &quot;created_at&quot; datetime(6) NOT NULL, &quot;updated_at&quot; datetime(6) NOT NULL) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::InternalMetadata Load (0.2ms)[0m  [1m[34mSELECT * FROM &quot;ar_internal_metadata&quot; WHERE &quot;ar_internal_metadata&quot;.&quot;key&quot; = &#39;environment&#39; ORDER BY &quot;ar_internal_metadata&quot;.&quot;key&quot; ASC LIMIT 1 /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::InternalMetadata Create (0.2ms)[0m  [1m[32mINSERT INTO &quot;ar_internal_metadata&quot; (&quot;key&quot;, &quot;value&quot;, &quot;created_at&quot;, &quot;updated_at&quot;) VALUES (&#39;environment&#39;, &#39;development&#39;, &#39;2025-04-21 10:25:12.416691&#39;, &#39;2025-04-21 10:25:12.416696&#39;) RETURNING &quot;key&quot; /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Migrating to <a href="../CreateUsers.html"><code>CreateUsers</code></a> (20250421091412)</p>
+
+<pre>[1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (3.1ms)[0m  [1m[35mCREATE TABLE &quot;users&quot; (&quot;id&quot; integer PRIMARY KEY AUTOINCREMENT NOT NULL, &quot;email_address&quot; varchar NOT NULL, &quot;password_digest&quot; varchar NOT NULL, &quot;created_at&quot; datetime(6) NOT NULL, &quot;updated_at&quot; datetime(6) NOT NULL) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.2ms)[0m  [1m[35mCREATE UNIQUE INDEX &quot;index_users_on_email_address&quot; ON &quot;users&quot; (&quot;email_address&quot;) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Create (0.6ms)[0m  [1m[32mINSERT INTO &quot;schema_migrations&quot; (&quot;version&quot;) VALUES (&#39;20250421091412&#39;) RETURNING &quot;version&quot; /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mTRANSACTION (0.8ms)[0m  [1m[35mCOMMIT TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Migrating to <a href="../CreateSessions.html"><code>CreateSessions</code></a> (20250421091414)</p>
+
+<pre>[1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (1.4ms)[0m  [1m[35mCREATE TABLE &quot;sessions&quot; (&quot;id&quot; integer PRIMARY KEY AUTOINCREMENT NOT NULL, &quot;user_id&quot; integer NOT NULL, &quot;ip_address&quot; varchar, &quot;user_agent&quot; varchar, &quot;created_at&quot; datetime(6) NOT NULL, &quot;updated_at&quot; datetime(6) NOT NULL, CONSTRAINT &quot;fk_rails_758836b4f0&quot;</pre>
+
+<p>FOREIGN KEY (“user_id”)</p>
+
+<pre>REFERENCES &quot;users&quot; (&quot;id&quot;)</pre>
+
+<p>) /*application=‘BookLendingLibrary’*/[0m</p>
+
+<pre>[1m[35m (7.8ms)[0m  [1m[35mCREATE INDEX &quot;index_sessions_on_user_id&quot; ON &quot;sessions&quot; (&quot;user_id&quot;) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Create (1.5ms)[0m  [1m[32mINSERT INTO &quot;schema_migrations&quot; (&quot;version&quot;) VALUES (&#39;20250421091414&#39;) RETURNING &quot;version&quot; /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mTRANSACTION (0.7ms)[0m  [1m[35mCOMMIT TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (2.1ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (2.6ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (2.9ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::InternalMetadata Load (0.9ms)[0m  [1m[34mSELECT * FROM &quot;ar_internal_metadata&quot; WHERE &quot;ar_internal_metadata&quot;.&quot;key&quot; = &#39;environment&#39; ORDER BY &quot;ar_internal_metadata&quot;.&quot;key&quot; ASC LIMIT 1 /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Migrating to <a href="../AddRoleToUsers.html"><code>AddRoleToUsers</code></a> (20250421103402)</p>
+
+<pre>[1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (5.0ms)[0m  [1m[35mALTER TABLE &quot;users&quot; ADD &quot;role&quot; varchar DEFAULT &#39;member&#39; NOT NULL /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.2ms)[0m  [1m[35mCREATE INDEX &quot;index_users_on_role&quot; ON &quot;users&quot; (&quot;role&quot;) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO &quot;schema_migrations&quot; (&quot;version&quot;) VALUES (&#39;20250421103402&#39;) RETURNING &quot;version&quot; /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mTRANSACTION (21.6ms)[0m  [1m[35mCOMMIT TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (2.5ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (2.4ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (2.5ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (3.6ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::InternalMetadata Load (0.2ms)[0m  [1m[34mSELECT * FROM &quot;ar_internal_metadata&quot; WHERE &quot;ar_internal_metadata&quot;.&quot;key&quot; = &#39;environment&#39; ORDER BY &quot;ar_internal_metadata&quot;.&quot;key&quot; ASC LIMIT 1 /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Migrating to <a href="../CreateBooks.html"><code>CreateBooks</code></a> (20250421183534)</p>
+
+<pre>[1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (5.8ms)[0m  [1m[35mCREATE TABLE &quot;books&quot; (&quot;id&quot; integer PRIMARY KEY AUTOINCREMENT NOT NULL, &quot;title&quot; varchar NOT NULL, &quot;author&quot; varchar NOT NULL, &quot;isbn&quot; varchar NOT NULL, &quot;description&quot; text, &quot;created_at&quot; datetime(6) NOT NULL, &quot;updated_at&quot; datetime(6) NOT NULL) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.2ms)[0m  [1m[35mCREATE UNIQUE INDEX &quot;index_books_on_isbn&quot; ON &quot;books&quot; (&quot;isbn&quot;) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO &quot;schema_migrations&quot; (&quot;version&quot;) VALUES (&#39;20250421183534&#39;) RETURNING &quot;version&quot; /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mTRANSACTION (20.4ms)[0m  [1m[35mCOMMIT TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Migrating to <a href="../CreateBorrowings.html"><code>CreateBorrowings</code></a> (20250421184649)</p>
+
+<pre>[1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (3.9ms)[0m  [1m[35mCREATE TABLE &quot;borrowings&quot; (&quot;id&quot; integer PRIMARY KEY AUTOINCREMENT NOT NULL, &quot;user_id&quot; integer NOT NULL, &quot;book_id&quot; integer NOT NULL, &quot;borrowed_at&quot; datetime(6) NOT NULL, &quot;due_date&quot; date NOT NULL, &quot;returned_at&quot; datetime(6), &quot;created_at&quot; datetime(6) NOT NULL, &quot;updated_at&quot; datetime(6) NOT NULL, CONSTRAINT &quot;fk_rails_64d35f133d&quot;</pre>
+
+<p>FOREIGN KEY (“user_id”)</p>
+
+<pre>REFERENCES &quot;users&quot; (&quot;id&quot;)</pre>
+
+<p>, CONSTRAINT “fk_rails_2d6421032c” FOREIGN KEY (“book_id”)</p>
+
+<pre>REFERENCES &quot;books&quot; (&quot;id&quot;)</pre>
+
+<p>) /*application=‘BookLendingLibrary’*/[0m</p>
+
+<pre>[1m[35m (0.2ms)[0m  [1m[35mCREATE INDEX &quot;index_borrowings_on_user_id&quot; ON &quot;borrowings&quot; (&quot;user_id&quot;) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.4ms)[0m  [1m[35mCREATE INDEX &quot;index_borrowings_on_book_id&quot; ON &quot;borrowings&quot; (&quot;book_id&quot;) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO &quot;schema_migrations&quot; (&quot;version&quot;) VALUES (&#39;20250421184649&#39;) RETURNING &quot;version&quot; /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mTRANSACTION (6.1ms)[0m  [1m[35mCOMMIT TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (2.8ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (3.2ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Started GET “/” for ::1 at 2025-04-22 19:26:05 +0300</p>
+
+<pre>[1m[36mActiveRecord::SchemaMigration Load (2.0ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Processing by Rails::WelcomeController#index as HTML</p>
+
+<pre>Rendering /home/kemboiray/.local/share/mise/installs/ruby/3.4.2/lib64/ruby/gems/3.4.0/gems/railties-8.0.2/lib/rails/templates/rails/welcome/index.html.erb
+Rendered /home/kemboiray/.local/share/mise/installs/ruby/3.4.2/lib64/ruby/gems/3.4.0/gems/railties-8.0.2/lib/rails/templates/rails/welcome/index.html.erb (Duration: 2.0ms | GC: 0.0ms)</pre>
+
+<p>Completed 200 OK in 189ms (Views: 15.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.0ms)</p>
+
+<p>Started GET “/session” for ::1 at 2025-04-22 19:26:36 +0300</p>
+
+<p>AbstractController::ActionNotFound (The action ‘show’ could not be found for <a href="../SessionsController.html"><code>SessionsController</code></a>):</p>
+
+<p>actionpack (8.0.2) lib/abstract_controller/base.rb:158:in ‘AbstractController::Base#process’ actionview (8.0.2) lib/action_view/rendering.rb:40:in ‘ActionView::Rendering#process’ actionpack (8.0.2) lib/action_controller/metal.rb:252:in ‘ActionController::Metal#dispatch’ actionpack (8.0.2) lib/action_controller/metal.rb:335:in ‘ActionController::Metal.dispatch’ actionpack (8.0.2) lib/action_dispatch/routing/route_set.rb:67:in ‘ActionDispatch::Routing::RouteSet::Dispatcher#dispatch’ actionpack (8.0.2) lib/action_dispatch/routing/route_set.rb:50:in ‘ActionDispatch::Routing::RouteSet::Dispatcher#serve’ actionpack (8.0.2) lib/action_dispatch/journey/router.rb:53:in ‘block in ActionDispatch::Journey::Router#serve’ actionpack (8.0.2) lib/action_dispatch/journey/router.rb:133:in ‘block in ActionDispatch::Journey::Router#find_routes’ actionpack (8.0.2) lib/action_dispatch/journey/router.rb:126:in ‘Array#each’ actionpack (8.0.2) lib/action_dispatch/journey/router.rb:126:in ‘ActionDispatch::Journey::Router#find_routes’ actionpack (8.0.2) lib/action_dispatch/journey/router.rb:34:in ‘ActionDispatch::Journey::Router#serve’ actionpack (8.0.2) lib/action_dispatch/routing/route_set.rb:908:in ‘ActionDispatch::Routing::RouteSet#call’ railties (8.0.2) lib/rails/engine/lazy_route_set.rb:68:in ‘Rails::Engine::LazyRouteSet#call’ rack (3.1.13) lib/rack/tempfile_reaper.rb:20:in ‘Rack::TempfileReaper#call’ rack (3.1.13) lib/rack/etag.rb:29:in ‘Rack::ETag#call’ rack (3.1.13) lib/rack/conditional_get.rb:31:in ‘Rack::ConditionalGet#call’ rack (3.1.13) lib/rack/head.rb:15:in ‘Rack::Head#call’ actionpack (8.0.2) lib/action_dispatch/http/permissions_policy.rb:38:in ‘ActionDispatch::PermissionsPolicy::Middleware#call’ actionpack (8.0.2) lib/action_dispatch/http/content_security_policy.rb:38:in ‘ActionDispatch::ContentSecurityPolicy::Middleware#call’ rack-session (2.1.0) lib/rack/session/abstract/id.rb:274:in ‘Rack::Session::Abstract::Persisted#context’ rack-session (2.1.0) lib/rack/session/abstract/id.rb:268:in ‘Rack::Session::Abstract::Persisted#call’ actionpack (8.0.2) lib/action_dispatch/middleware/cookies.rb:706:in ‘ActionDispatch::Cookies#call’ activerecord (8.0.2) lib/active_record/migration.rb:671:in ‘ActiveRecord::Migration::CheckPending#call’ actionpack (8.0.2) lib/action_dispatch/middleware/callbacks.rb:31:in ‘block in ActionDispatch::Callbacks#call’ activesupport (8.0.2) lib/active_support/callbacks.rb:100:in ‘ActiveSupport::Callbacks#run_callbacks’ actionpack (8.0.2) lib/action_dispatch/middleware/callbacks.rb:30:in ‘ActionDispatch::Callbacks#call’ actionpack (8.0.2) lib/action_dispatch/middleware/executor.rb:16:in ‘ActionDispatch::Executor#call’ actionpack (8.0.2) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in ‘ActionDispatch::ActionableExceptions#call’ actionpack (8.0.2) lib/action_dispatch/middleware/debug_exceptions.rb:31:in ‘ActionDispatch::DebugExceptions#call’ web-console (4.2.1) lib/web_console/middleware.rb:132:in ‘WebConsole::Middleware#call_app’ web-console (4.2.1) lib/web_console/middleware.rb:28:in ‘block in WebConsole::Middleware#call’ web-console (4.2.1) lib/web_console/middleware.rb:17:in ‘Kernel#catch’ web-console (4.2.1) lib/web_console/middleware.rb:17:in ‘WebConsole::Middleware#call’ actionpack (8.0.2) lib/action_dispatch/middleware/show_exceptions.rb:32:in ‘ActionDispatch::ShowExceptions#call’ railties (8.0.2) lib/rails/rack/logger.rb:41:in ‘Rails::Rack::Logger#call_app’ railties (8.0.2) lib/rails/rack/logger.rb:29:in ‘Rails::Rack::Logger#call’ actionpack (8.0.2) lib/action_dispatch/middleware/remote_ip.rb:96:in ‘ActionDispatch::RemoteIp#call’ actionpack (8.0.2) lib/action_dispatch/middleware/request_id.rb:34:in ‘ActionDispatch::RequestId#call’ rack (3.1.13) lib/rack/method_override.rb:28:in ‘Rack::MethodOverride#call’ rack (3.1.13) lib/rack/runtime.rb:24:in ‘Rack::Runtime#call’ actionpack (8.0.2) lib/action_dispatch/middleware/server_timing.rb:61:in ‘block in ActionDispatch::ServerTiming#call’ actionpack (8.0.2) lib/action_dispatch/middleware/server_timing.rb:26:in ‘ActionDispatch::ServerTiming::Subscriber#collect_events’ actionpack (8.0.2) lib/action_dispatch/middleware/server_timing.rb:60:in ‘ActionDispatch::ServerTiming#call’ actionpack (8.0.2) lib/action_dispatch/middleware/executor.rb:16:in ‘ActionDispatch::Executor#call’ actionpack (8.0.2) lib/action_dispatch/middleware/static.rb:27:in ‘ActionDispatch::Static#call’ rack (3.1.13) lib/rack/sendfile.rb:114:in ‘Rack::Sendfile#call’ actionpack (8.0.2) lib/action_dispatch/middleware/host_authorization.rb:143:in ‘ActionDispatch::HostAuthorization#call’ railties (8.0.2) lib/rails/engine.rb:535:in ‘Rails::Engine#call’ puma (6.6.0) lib/puma/configuration.rb:279:in ‘Puma::Configuration::ConfigMiddleware#call’ puma (6.6.0) lib/puma/request.rb:99:in ‘block in Puma::Request#handle_request’ puma (6.6.0) lib/puma/thread_pool.rb:390:in ‘Puma::ThreadPool#with_force_shutdown’ puma (6.6.0) lib/puma/request.rb:98:in ‘Puma::Request#handle_request’ puma (6.6.0) lib/puma/server.rb:472:in ‘Puma::Server#process_client’ puma (6.6.0) lib/puma/server.rb:254:in ‘block in Puma::Server#run’ puma (6.6.0) lib/puma/thread_pool.rb:167:in ‘block in Puma::ThreadPool#spawn_thread’ Started GET “/favicon.ico” for ::1 at 2025-04-22 19:26:36 +0300</p>
+
+<p>ActionController::RoutingError (No route matches [GET] “/favicon.ico”):</p>
+
+<p>Started GET “/session/new” for ::1 at 2025-04-22 19:26:43 +0300 Processing by <a href="../SessionsController.html#method-i-new"><code>SessionsController#new</code></a> as HTML</p>
+
+<pre>Rendering layout layouts/application.html.erb
+Rendering sessions/new.html.erb within layouts/application
+Rendered sessions/new.html.erb within layouts/application (Duration: 15.2ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 48.8ms | GC: 2.2ms)</pre>
+
+<p>Completed 200 OK in 111ms (Views: 55.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 4.8ms)</p>
+
+<p>Started GET “/assets/tailwind-9b8c0467.css” for ::1 at 2025-04-22 19:26:43 +0300 Started GET “/assets/turbo.min-1262d735.js” for ::1 at 2025-04-22 19:26:43 +0300 Started GET “/assets/stimulus.min-4b1e420e.js” for ::1 at 2025-04-22 19:26:43 +0300 Started GET “/session/register” for ::1 at 2025-04-22 19:27:19 +0300</p>
+
+<p>ActionController::RoutingError (No route matches [GET] “/session/register”):</p>
+
+<p>Started GET “/register” for ::1 at 2025-04-22 19:27:27 +0300</p>
+
+<p>ActionController::RoutingError (No route matches [GET] “/register”):</p>
+
+<pre>[1m[36mActiveRecord::SchemaMigration Load (3.2ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::InternalMetadata Load (0.2ms)[0m  [1m[34mSELECT * FROM &quot;ar_internal_metadata&quot; WHERE &quot;ar_internal_metadata&quot;.&quot;key&quot; = &#39;environment&#39; ORDER BY &quot;ar_internal_metadata&quot;.&quot;key&quot; ASC LIMIT 1 /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Migrating to <a href="../CreateActiveStorageTables.html"><code>CreateActiveStorageTables</code></a> (20250422164705)</p>
+
+<pre>[1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (5.8ms)[0m  [1m[35mCREATE TABLE &quot;active_storage_blobs&quot; (&quot;id&quot; integer PRIMARY KEY AUTOINCREMENT NOT NULL, &quot;key&quot; varchar NOT NULL, &quot;filename&quot; varchar NOT NULL, &quot;content_type&quot; varchar, &quot;metadata&quot; text, &quot;service_name&quot; varchar NOT NULL, &quot;byte_size&quot; bigint NOT NULL, &quot;checksum&quot; varchar, &quot;created_at&quot; datetime(6) NOT NULL) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.2ms)[0m  [1m[35mCREATE UNIQUE INDEX &quot;index_active_storage_blobs_on_key&quot; ON &quot;active_storage_blobs&quot; (&quot;key&quot;) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.2ms)[0m  [1m[35mCREATE TABLE &quot;active_storage_attachments&quot; (&quot;id&quot; integer PRIMARY KEY AUTOINCREMENT NOT NULL, &quot;name&quot; varchar NOT NULL, &quot;record_type&quot; varchar NOT NULL, &quot;record_id&quot; bigint NOT NULL, &quot;blob_id&quot; bigint NOT NULL, &quot;created_at&quot; datetime(6) NOT NULL, CONSTRAINT &quot;fk_rails_c3b3935057&quot;</pre>
+
+<p>FOREIGN KEY (“blob_id”)</p>
+
+<pre>REFERENCES &quot;active_storage_blobs&quot; (&quot;id&quot;)</pre>
+
+<p>) /*application=‘BookLendingLibrary’*/[0m</p>
+
+<pre>[1m[35m (0.2ms)[0m  [1m[35mCREATE INDEX &quot;index_active_storage_attachments_on_blob_id&quot; ON &quot;active_storage_attachments&quot; (&quot;blob_id&quot;) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.1ms)[0m  [1m[35mCREATE UNIQUE INDEX &quot;index_active_storage_attachments_uniqueness&quot; ON &quot;active_storage_attachments&quot; (&quot;record_type&quot;, &quot;record_id&quot;, &quot;name&quot;, &quot;blob_id&quot;) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.2ms)[0m  [1m[35mCREATE TABLE &quot;active_storage_variant_records&quot; (&quot;id&quot; integer PRIMARY KEY AUTOINCREMENT NOT NULL, &quot;blob_id&quot; bigint NOT NULL, &quot;variation_digest&quot; varchar NOT NULL, CONSTRAINT &quot;fk_rails_993965df05&quot;</pre>
+
+<p>FOREIGN KEY (“blob_id”)</p>
+
+<pre>REFERENCES &quot;active_storage_blobs&quot; (&quot;id&quot;)</pre>
+
+<p>) /*application=‘BookLendingLibrary’*/[0m</p>
+
+<pre>[1m[35m (0.4ms)[0m  [1m[35mCREATE UNIQUE INDEX &quot;index_active_storage_variant_records_uniqueness&quot; ON &quot;active_storage_variant_records&quot; (&quot;blob_id&quot;, &quot;variation_digest&quot;) /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO &quot;schema_migrations&quot; (&quot;version&quot;) VALUES (&#39;20250422164705&#39;) RETURNING &quot;version&quot; /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mTRANSACTION (21.3ms)[0m  [1m[35mCOMMIT TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (0.8ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (2.8ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mActiveRecord::SchemaMigration Load (4.9ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Started GET “/session/new” for ::1 at 2025-04-23 15:31:33 +0300</p>
+
+<pre>[1m[36mActiveRecord::SchemaMigration Load (1.0ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Processing by <a href="../SessionsController.html#method-i-new"><code>SessionsController#new</code></a> as HTML</p>
+
+<pre>Rendering layout layouts/application.html.erb
+Rendering sessions/new.html.erb within layouts/application
+Rendered sessions/new.html.erb within layouts/application (Duration: 14.8ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 40.4ms | GC: 0.0ms)</pre>
+
+<p>Completed 200 OK in 133ms (Views: 55.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)</p>
+
+<p>Started GET “/assets/tailwind-9b8c0467.css” for ::1 at 2025-04-23 15:31:33 +0300</p>
+
+<pre>[1m[36mUser Load (0.2ms)[0m  [1m[34mSELECT &quot;users&quot;.* FROM &quot;users&quot; WHERE &quot;users&quot;.&quot;role&quot; = &#39;member&#39; /* loading for pp */ LIMIT 11 /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mTRANSACTION (4.6ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35mSQL (24.1ms)[0m  [1m[35mPRAGMA foreign_keys /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35mSQL (0.1ms)[0m  [1m[35mPRAGMA defer_foreign_keys /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.3ms)[0m  [1m[35mPRAGMA defer_foreign_keys = ON /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.1ms)[0m  [1m[35mPRAGMA foreign_keys = OFF /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mFixtures Load (1.5ms)[0m  [1m[31mDELETE FROM &quot;books&quot;;</pre>
+
+<p>DELETE FROM “borrowings”; DELETE FROM “users”; INSERT INTO “books” (“id”, “title”, “author”, “isbn”, “description”, “created_at”, “updated_at”) VALUES (980190962, ‘MyString’, ‘MyString’, ‘MyString’, ‘MyText’, ‘2025-04-23 13:00:44.867359’, ‘2025-04-23 13:00:44.867359’), (298486374, ‘MyString’, ‘MyString’, ‘MyString’, ‘MyText’, ‘2025-04-23 13:00:44.867359’, ‘2025-04-23 13:00:44.867359’); INSERT INTO “borrowings” (“id”, “user_id”, “book_id”, “borrowed_at”, “due_date”, “returned_at”, “created_at”, “updated_at”) VALUES (980190962, 980190962, 980190962, ‘2025-04-21 21:46:49’, ‘2025-04-21’, ‘2025-04-21 21:46:49’, ‘2025-04-23 13:00:44.891833’, ‘2025-04-23 13:00:44.891833’), (298486374, 298486374, 298486374, ‘2025-04-21 21:46:49’, ‘2025-04-21’, ‘2025-04-21 21:46:49’, ‘2025-04-23 13:00:44.891833’, ‘2025-04-23 13:00:44.891833’); INSERT INTO “users” (“id”, “email_address”, “password_digest”, “created_at”, “updated_at”, “role”) VALUES (980190962, ‘one@example.com’, ‘$2a$12$rJc4nFz2D06/pnuAHTfON.MAmZaOP550TuQL8Gvmn0t/AIZTYwlLW’, ‘2025-04-23 13:00:44.909966’, ‘2025-04-23 13:00:44.909966’, ‘admin’), (298486374, ‘two@example.com’, ‘$2a$12$rJc4nFz2D06/pnuAHTfON.MAmZaOP550TuQL8Gvmn0t/AIZTYwlLW’, ‘2025-04-23 13:00:44.909966’, ‘2025-04-23 13:00:44.909966’, ‘member’)[0m</p>
+
+<pre>[1m[35m (1.0ms)[0m  [1m[35mPRAGMA defer_foreign_keys = 0 /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.1ms)[0m  [1m[35mPRAGMA foreign_keys = 1 /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mTRANSACTION (0.2ms)[0m  [1m[31mROLLBACK TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mUser Load (3.5ms)[0m  [1m[34mSELECT &quot;users&quot;.* FROM &quot;users&quot; /* loading for pp */ LIMIT 11 /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mTRANSACTION (4.6ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35mSQL (24.4ms)[0m  [1m[35mPRAGMA foreign_keys /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35mSQL (0.1ms)[0m  [1m[35mPRAGMA defer_foreign_keys /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.4ms)[0m  [1m[35mPRAGMA defer_foreign_keys = ON /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.1ms)[0m  [1m[35mPRAGMA foreign_keys = OFF /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mFixtures Load (0.9ms)[0m  [1m[31mDELETE FROM &quot;books&quot;;</pre>
+
+<p>DELETE FROM “borrowings”; DELETE FROM “users”; INSERT INTO “books” (“id”, “title”, “author”, “isbn”, “description”, “created_at”, “updated_at”) VALUES (980190962, ‘MyString’, ‘MyString’, ‘MyString1’, ‘MyText’, ‘2025-04-23 13:01:44.599346’, ‘2025-04-23 13:01:44.599346’), (298486374, ‘MyString’, ‘MyString’, ‘MyString2’, ‘MyText’, ‘2025-04-23 13:01:44.599346’, ‘2025-04-23 13:01:44.599346’); INSERT INTO “borrowings” (“id”, “user_id”, “book_id”, “borrowed_at”, “due_date”, “returned_at”, “created_at”, “updated_at”) VALUES (980190962, 980190962, 980190962, ‘2025-04-21 21:46:49’, ‘2025-04-21’, ‘2025-04-21 21:46:49’, ‘2025-04-23 13:01:44.619754’, ‘2025-04-23 13:01:44.619754’), (298486374, 298486374, 298486374, ‘2025-04-21 21:46:49’, ‘2025-04-21’, ‘2025-04-21 21:46:49’, ‘2025-04-23 13:01:44.619754’, ‘2025-04-23 13:01:44.619754’); INSERT INTO “users” (“id”, “email_address”, “password_digest”, “created_at”, “updated_at”, “role”) VALUES (980190962, ‘one@example.com’, ‘$2a$12$5Gem/xq/5IAvBQEHL8O.EeTbWXeG/f1bnhF/kTETegEELD6TKa7zO’, ‘2025-04-23 13:01:44.637886’, ‘2025-04-23 13:01:44.637886’, ‘admin’), (298486374, ‘two@example.com’, ‘$2a$12$5Gem/xq/5IAvBQEHL8O.EeTbWXeG/f1bnhF/kTETegEELD6TKa7zO’, ‘2025-04-23 13:01:44.637886’, ‘2025-04-23 13:01:44.637886’, ‘member’)[0m</p>
+
+<pre>[1m[35m (0.1ms)[0m  [1m[35mPRAGMA defer_foreign_keys = 0 /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (0.1ms)[0m  [1m[35mPRAGMA foreign_keys = 1 /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mTRANSACTION (10.4ms)[0m  [1m[35mCOMMIT TRANSACTION /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[35m (1.5ms)[0m  [1m[35mPRAGMA foreign_key_check /*application=&#39;BookLendingLibrary&#39;*/[0m
+[1m[36mUser Load (2.3ms)[0m  [1m[34mSELECT &quot;users&quot;.* FROM &quot;users&quot; /* loading for pp */ LIMIT 11 /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Started POST “/session” for ::1 at 2025-04-23 16:02:47 +0300 Processing by <a href="../SessionsController.html#method-i-create"><code>SessionsController#create</code></a> as TURBO_STREAM</p>
+
+<pre>Parameters: {&quot;authenticity_token&quot; =&gt; &quot;[FILTERED]&quot;, &quot;email_address&quot; =&gt; &quot;[FILTERED]&quot;, &quot;password&quot; =&gt; &quot;[FILTERED]&quot;, &quot;commit&quot; =&gt; &quot;Sign in&quot;}</pre>
+
+<p>[31mUnpermitted parameters: :authenticity_token, :commit. Context: { controller: <a href="../SessionsController.html"><code>SessionsController</code></a>, action: create, request: <ActionDispatch::Request:0x00007f8790878998&gt;, params: {“authenticity_token” =&gt; “[FILTERED]”, “email_address” =&gt; “[FILTERED]”, “password” =&gt; “[FILTERED]”, “commit” =&gt; “Sign in”, “controller” =&gt; “sessions”, “action” =&gt; “create”} }[0m</p>
+
+<pre>[1m[36mUser Load (0.2ms)[0m  [1m[34mSELECT &quot;users&quot;.* FROM &quot;users&quot; WHERE &quot;users&quot;.&quot;email_address&quot; = &#39;one@example.com&#39; LIMIT 1 /*action=&#39;create&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;sessions&#39;*/[0m
+↳ app/controllers/sessions_controller.rb:9:in &#39;SessionsController#create&#39;
+[1m[36mTRANSACTION (2.0ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*action=&#39;create&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;sessions&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:42:in &#39;Authentication#start_new_session_for&#39;
+[1m[36mSession Create (11.8ms)[0m  [1m[32mINSERT INTO &quot;sessions&quot; (&quot;user_id&quot;, &quot;ip_address&quot;, &quot;user_agent&quot;, &quot;created_at&quot;, &quot;updated_at&quot;) VALUES (980190962, &#39;::1&#39;, &#39;Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36&#39;, &#39;2025-04-23 13:02:48.008076&#39;, &#39;2025-04-23 13:02:48.008076&#39;) RETURNING &quot;id&quot; /*action=&#39;create&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;sessions&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:42:in &#39;Authentication#start_new_session_for&#39;
+[1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT TRANSACTION /*action=&#39;create&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;sessions&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:42:in &#39;Authentication#start_new_session_for&#39;</pre>
+
+<p>Completed 500 Internal Server Error in 544ms (ActiveRecord: 24.7ms (2 queries, 0 cached) | GC: 0.0ms)</p>
+
+<p>NameError (undefined local variable or method ‘root_url’ for an instance of <a href="../SessionsController.html"><code>SessionsController</code></a>):</p>
+
+<p>app/controllers/concerns/authentication.rb:38:in ‘Authentication#after_authentication_url’ app/controllers/sessions_controller.rb:11:in ‘SessionsController#create’ Started GET “/session/new” for ::1 at 2025-04-23 16:03:32 +0300 Processing by <a href="../SessionsController.html#method-i-new"><code>SessionsController#new</code></a> as HTML</p>
+
+<pre>Rendering layout layouts/application.html.erb
+Rendering sessions/new.html.erb within layouts/application
+Rendered sessions/new.html.erb within layouts/application (Duration: 6.3ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 21.8ms | GC: 2.1ms)</pre>
+
+<p>Completed 200 OK in 53ms (Views: 28.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 2.1ms)</p>
+
+<p>Started POST “/session” for ::1 at 2025-04-23 16:03:44 +0300 Processing by <a href="../SessionsController.html#method-i-create"><code>SessionsController#create</code></a> as TURBO_STREAM</p>
+
+<pre>Parameters: {&quot;authenticity_token&quot; =&gt; &quot;[FILTERED]&quot;, &quot;email_address&quot; =&gt; &quot;[FILTERED]&quot;, &quot;password&quot; =&gt; &quot;[FILTERED]&quot;, &quot;commit&quot; =&gt; &quot;Sign in&quot;}</pre>
+
+<p>[31mUnpermitted parameters: :authenticity_token, :commit. Context: { controller: <a href="../SessionsController.html"><code>SessionsController</code></a>, action: create, request: <ActionDispatch::Request:0x00007f879060a648&gt;, params: {“authenticity_token” =&gt; “[FILTERED]”, “email_address” =&gt; “[FILTERED]”, “password” =&gt; “[FILTERED]”, “commit” =&gt; “Sign in”, “controller” =&gt; “sessions”, “action” =&gt; “create”} }[0m</p>
+
+<pre>[1m[36mUser Load (0.4ms)[0m  [1m[34mSELECT &quot;users&quot;.* FROM &quot;users&quot; WHERE &quot;users&quot;.&quot;email_address&quot; = &#39;one@example.com&#39; LIMIT 1 /*action=&#39;create&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;sessions&#39;*/[0m
+↳ app/controllers/sessions_controller.rb:9:in &#39;SessionsController#create&#39;
+[1m[36mTRANSACTION (1.5ms)[0m  [1m[35mBEGIN immediate TRANSACTION /*action=&#39;create&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;sessions&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:42:in &#39;Authentication#start_new_session_for&#39;
+[1m[36mSession Create (7.7ms)[0m  [1m[32mINSERT INTO &quot;sessions&quot; (&quot;user_id&quot;, &quot;ip_address&quot;, &quot;user_agent&quot;, &quot;created_at&quot;, &quot;updated_at&quot;) VALUES (980190962, &#39;::1&#39;, &#39;Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36&#39;, &#39;2025-04-23 13:03:45.176441&#39;, &#39;2025-04-23 13:03:45.176441&#39;) RETURNING &quot;id&quot; /*action=&#39;create&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;sessions&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:42:in &#39;Authentication#start_new_session_for&#39;
+[1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT TRANSACTION /*action=&#39;create&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;sessions&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:42:in &#39;Authentication#start_new_session_for&#39;</pre>
+
+<p>Redirected to <a href="http://localhost:3000">localhost:3000</a>/ Completed 302 Found in 486ms (ActiveRecord: 13.8ms (2 queries, 0 cached) | GC: 22.3ms)</p>
+
+<p>Started GET “/” for ::1 at 2025-04-23 16:03:45 +0300 Processing by <a href="../BooksController.html#method-i-index"><code>BooksController#index</code></a> as TURBO_STREAM</p>
+
+<pre>[1m[36mSession Load (0.7ms)[0m  [1m[34mSELECT &quot;sessions&quot;.* FROM &quot;sessions&quot; WHERE &quot;sessions&quot;.&quot;id&quot; = 2 LIMIT 1 /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:29:in &#39;Authentication#find_session_by_cookie&#39;
+Rendering layout layouts/application.html.erb
+Rendering books/index.html.erb within layouts/application
+[1m[36mBook Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM &quot;books&quot; LIMIT 1 /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/views/books/index.html.erb:14
+[1m[36mBook Load (0.1ms)[0m  [1m[34mSELECT &quot;books&quot;.* FROM &quot;books&quot; /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/views/books/index.html.erb:15
+Rendered books/_book.html.erb (Duration: 2.2ms | GC: 0.7ms)
+Rendered books/_book.html.erb (Duration: 0.1ms | GC: 0.0ms)
+Rendered books/index.html.erb within layouts/application (Duration: 57.2ms | GC: 9.3ms)
+Rendered layout layouts/application.html.erb (Duration: 62.5ms | GC: 11.1ms)</pre>
+
+<p>Completed 200 OK in 128ms (Views: 65.2ms | ActiveRecord: 3.4ms (3 queries, 0 cached) | GC: 19.5ms)</p>
+
+<p>Started GET “/books/new” for ::1 at 2025-04-23 16:04:11 +0300 Processing by <a href="../BooksController.html#method-i-new"><code>BooksController#new</code></a> as HTML</p>
+
+<pre>[1m[36mSession Load (0.8ms)[0m  [1m[34mSELECT &quot;sessions&quot;.* FROM &quot;sessions&quot; WHERE &quot;sessions&quot;.&quot;id&quot; = 2 LIMIT 1 /*action=&#39;new&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:29:in &#39;Authentication#find_session_by_cookie&#39;
+Rendering layout layouts/application.html.erb
+Rendering books/new.html.erb within layouts/application
+Rendered books/_form.html.erb (Duration: 35.9ms | GC: 7.0ms)
+Rendered books/new.html.erb within layouts/application (Duration: 45.3ms | GC: 7.0ms)
+Rendered layout layouts/application.html.erb (Duration: 48.2ms | GC: 7.0ms)</pre>
+
+<p>Completed 200 OK in 76ms (Views: 49.1ms | ActiveRecord: 0.8ms (1 query, 0 cached) | GC: 9.4ms)</p>
+
+<p>Started GET “/books” for ::1 at 2025-04-23 16:04:18 +0300 Processing by <a href="../BooksController.html#method-i-index"><code>BooksController#index</code></a> as HTML</p>
+
+<pre>[1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT &quot;sessions&quot;.* FROM &quot;sessions&quot; WHERE &quot;sessions&quot;.&quot;id&quot; = 2 LIMIT 1 /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:29:in &#39;Authentication#find_session_by_cookie&#39;
+Rendering layout layouts/application.html.erb
+Rendering books/index.html.erb within layouts/application
+[1m[36mBook Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM &quot;books&quot; LIMIT 1 /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/views/books/index.html.erb:14
+[1m[36mBook Load (0.1ms)[0m  [1m[34mSELECT &quot;books&quot;.* FROM &quot;books&quot; /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/views/books/index.html.erb:15
+Rendered books/_book.html.erb (Duration: 0.6ms | GC: 0.0ms)
+Rendered books/_book.html.erb (Duration: 0.1ms | GC: 0.0ms)
+Rendered books/index.html.erb within layouts/application (Duration: 15.1ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 17.2ms | GC: 0.0ms)</pre>
+
+<p>Completed 200 OK in 39ms (Views: 17.7ms | ActiveRecord: 0.3ms (3 queries, 0 cached) | GC: 0.0ms)</p>
+
+<p>Started GET “/books” for ::1 at 2025-04-23 16:04:20 +0300 Processing by <a href="../BooksController.html#method-i-index"><code>BooksController#index</code></a> as HTML</p>
+
+<pre>[1m[36mSession Load (0.1ms)[0m  [1m[34mSELECT &quot;sessions&quot;.* FROM &quot;sessions&quot; WHERE &quot;sessions&quot;.&quot;id&quot; = 2 LIMIT 1 /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:29:in &#39;Authentication#find_session_by_cookie&#39;
+Rendering layout layouts/application.html.erb
+Rendering books/index.html.erb within layouts/application
+[1m[36mBook Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM &quot;books&quot; LIMIT 1 /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/views/books/index.html.erb:14
+[1m[36mBook Load (0.1ms)[0m  [1m[34mSELECT &quot;books&quot;.* FROM &quot;books&quot; /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/views/books/index.html.erb:15
+Rendered books/_book.html.erb (Duration: 0.8ms | GC: 0.0ms)
+Rendered books/_book.html.erb (Duration: 1.9ms | GC: 0.0ms)
+Rendered books/index.html.erb within layouts/application (Duration: 16.6ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 18.8ms | GC: 0.0ms)</pre>
+
+<p>Completed 200 OK in 43ms (Views: 19.7ms | ActiveRecord: 0.3ms (3 queries, 0 cached) | GC: 0.0ms)</p>
+
+<pre>[1m[36mSession Load (3.1ms)[0m  [1m[34mSELECT &quot;sessions&quot;.* FROM &quot;sessions&quot; /* loading for pp */ LIMIT 11 /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Started GET “/books/298486374” for ::1 at 2025-04-23 16:21:25 +0300 Processing by <a href="../BooksController.html#method-i-show"><code>BooksController#show</code></a> as HTML</p>
+
+<pre>Parameters: {&quot;id&quot; =&gt; &quot;298486374&quot;}
+[1m[36mSession Load (3.2ms)[0m  [1m[34mSELECT &quot;sessions&quot;.* FROM &quot;sessions&quot; WHERE &quot;sessions&quot;.&quot;id&quot; = 2 LIMIT 1 /*action=&#39;show&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:29:in &#39;Authentication#find_session_by_cookie&#39;
+[1m[36mBook Load (0.1ms)[0m  [1m[34mSELECT &quot;books&quot;.* FROM &quot;books&quot; WHERE &quot;books&quot;.&quot;id&quot; = 298486374 LIMIT 1 /*action=&#39;show&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/controllers/books_controller.rb:63:in &#39;BooksController#set_book&#39;
+Rendering layout layouts/application.html.erb
+Rendering books/show.html.erb within layouts/application
+Rendered books/_book.html.erb (Duration: 0.4ms | GC: 0.0ms)
+Rendered books/show.html.erb within layouts/application (Duration: 20.6ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 22.9ms | GC: 0.0ms)</pre>
+
+<p>Completed 200 OK in 64ms (Views: 23.7ms | ActiveRecord: 3.3ms (2 queries, 0 cached) | GC: 1.1ms)</p>
+
+<p>Started GET “/books/298486374/edit” for ::1 at 2025-04-23 16:21:33 +0300 Processing by <a href="../BooksController.html#method-i-edit"><code>BooksController#edit</code></a> as HTML</p>
+
+<pre>Parameters: {&quot;id&quot; =&gt; &quot;298486374&quot;}
+[1m[36mSession Load (0.2ms)[0m  [1m[34mSELECT &quot;sessions&quot;.* FROM &quot;sessions&quot; WHERE &quot;sessions&quot;.&quot;id&quot; = 2 LIMIT 1 /*action=&#39;edit&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:29:in &#39;Authentication#find_session_by_cookie&#39;
+[1m[36mBook Load (0.1ms)[0m  [1m[34mSELECT &quot;books&quot;.* FROM &quot;books&quot; WHERE &quot;books&quot;.&quot;id&quot; = 298486374 LIMIT 1 /*action=&#39;edit&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/controllers/books_controller.rb:63:in &#39;BooksController#set_book&#39;
+Rendering layout layouts/application.html.erb
+Rendering books/edit.html.erb within layouts/application
+Rendered books/_form.html.erb (Duration: 30.3ms | GC: 0.0ms)
+Rendered books/edit.html.erb within layouts/application (Duration: 32.6ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 35.5ms | GC: 0.0ms)</pre>
+
+<p>Completed 200 OK in 66ms (Views: 37.3ms | ActiveRecord: 0.3ms (2 queries, 0 cached) | GC: 0.8ms)</p>
+
+<p>Started GET “/books” for ::1 at 2025-04-23 16:21:37 +0300 Processing by <a href="../BooksController.html#method-i-index"><code>BooksController#index</code></a> as HTML</p>
+
+<pre>[1m[36mSession Load (0.2ms)[0m  [1m[34mSELECT &quot;sessions&quot;.* FROM &quot;sessions&quot; WHERE &quot;sessions&quot;.&quot;id&quot; = 2 LIMIT 1 /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:29:in &#39;Authentication#find_session_by_cookie&#39;
+Rendering layout layouts/application.html.erb
+Rendering books/index.html.erb within layouts/application
+[1m[36mBook Exists? (0.2ms)[0m  [1m[34mSELECT 1 AS one FROM &quot;books&quot; LIMIT 1 /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/views/books/index.html.erb:14
+[1m[36mBook Load (0.1ms)[0m  [1m[34mSELECT &quot;books&quot;.* FROM &quot;books&quot; /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/views/books/index.html.erb:15
+Rendered books/_book.html.erb (Duration: 0.1ms | GC: 0.0ms)
+Rendered books/_book.html.erb (Duration: 0.1ms | GC: 0.0ms)
+Rendered books/index.html.erb within layouts/application (Duration: 14.8ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 19.0ms | GC: 0.0ms)</pre>
+
+<p>Completed 200 OK in 49ms (Views: 19.3ms | ActiveRecord: 0.5ms (3 queries, 0 cached) | GC: 0.4ms)</p>
+
+<p>Started GET “/books/new” for ::1 at 2025-04-23 16:27:34 +0300 Processing by <a href="../BooksController.html#method-i-new"><code>BooksController#new</code></a> as HTML</p>
+
+<pre>[1m[36mSession Load (3.6ms)[0m  [1m[34mSELECT &quot;sessions&quot;.* FROM &quot;sessions&quot; WHERE &quot;sessions&quot;.&quot;id&quot; = 2 LIMIT 1 /*action=&#39;new&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:29:in &#39;Authentication#find_session_by_cookie&#39;
+Rendering layout layouts/application.html.erb
+Rendering books/new.html.erb within layouts/application
+Rendered books/_form.html.erb (Duration: 3.9ms | GC: 0.0ms)
+Rendered books/new.html.erb within layouts/application (Duration: 4.4ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 6.1ms | GC: 0.0ms)</pre>
+
+<p>Completed 200 OK in 48ms (Views: 7.5ms | ActiveRecord: 3.6ms (1 query, 0 cached) | GC: 0.0ms)</p>
+
+<p>Started GET “/” for ::1 at 2025-04-23 18:13:13 +0300 Processing by <a href="../BooksController.html#method-i-index"><code>BooksController#index</code></a> as HTML Redirected to <a href="http://localhost:3000/session/new">localhost:3000/session/new</a> Filter chain halted as :require_authentication rendered or redirected Completed 302 Found in 45ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)</p>
+
+<p>Started GET “/session/new” for ::1 at 2025-04-23 18:13:14 +0300 Processing by <a href="../SessionsController.html#method-i-new"><code>SessionsController#new</code></a> as HTML</p>
+
+<pre>Rendering layout layouts/application.html.erb
+Rendering sessions/new.html.erb within layouts/application
+Rendered sessions/new.html.erb within layouts/application (Duration: 29.5ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 42.0ms | GC: 0.0ms)</pre>
+
+<p>Completed 200 OK in 71ms (Views: 42.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.5ms)</p>
+
+<p>Started GET “/favicon.ico” for ::1 at 2025-04-23 18:13:34 +0300</p>
+
+<p>ActionController::RoutingError (No route matches [GET] “/favicon.ico”):</p>
+
+<p>Started GET “/books” for ::1 at 2025-04-23 18:26:17 +0300 Processing by <a href="../BooksController.html#method-i-index"><code>BooksController#index</code></a> as HTML</p>
+
+<pre>[1m[36mSession Load (3.7ms)[0m  [1m[34mSELECT &quot;sessions&quot;.* FROM &quot;sessions&quot; WHERE &quot;sessions&quot;.&quot;id&quot; = 2 LIMIT 1 /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/controllers/concerns/authentication.rb:29:in &#39;Authentication#find_session_by_cookie&#39;
+Rendering layout layouts/application.html.erb
+Rendering books/index.html.erb within layouts/application
+[1m[36mBook Exists? (0.1ms)[0m  [1m[34mSELECT 1 AS one FROM &quot;books&quot; LIMIT 1 /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/views/books/index.html.erb:14
+[1m[36mBook Load (0.2ms)[0m  [1m[34mSELECT &quot;books&quot;.* FROM &quot;books&quot; /*action=&#39;index&#39;,application=&#39;BookLendingLibrary&#39;,controller=&#39;books&#39;*/[0m
+↳ app/views/books/index.html.erb:15
+Rendered books/_book.html.erb (Duration: 0.1ms | GC: 0.0ms)
+Rendered books/_book.html.erb (Duration: 0.8ms | GC: 0.0ms)
+Rendered books/index.html.erb within layouts/application (Duration: 45.3ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 47.2ms | GC: 0.0ms)</pre>
+
+<p>Completed 200 OK in 192ms (Views: 52.2ms | ActiveRecord: 4.0ms (3 queries, 0 cached) | GC: 0.0ms)</p>
+
+<p>Started GET “/session/new” for ::1 at 2025-04-24 07:47:09 +0300</p>
+
+<pre>[1m[36mActiveRecord::SchemaMigration Load (5.7ms)[0m  [1m[34mSELECT &quot;schema_migrations&quot;.&quot;version&quot; FROM &quot;schema_migrations&quot; ORDER BY &quot;schema_migrations&quot;.&quot;version&quot; ASC /*application=&#39;BookLendingLibrary&#39;*/[0m</pre>
+
+<p>Processing by <a href="../SessionsController.html#method-i-new"><code>SessionsController#new</code></a> as HTML</p>
+
+<pre>Rendering layout layouts/application.html.erb
+Rendering sessions/new.html.erb within layouts/application
+Rendered sessions/new.html.erb within layouts/application (Duration: 31.9ms | GC: 0.0ms)
+Rendered layout layouts/application.html.erb (Duration: 147.6ms | GC: 0.0ms)</pre>
+
+<p>Completed 200 OK in 348ms (Views: 182.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)</p>
+
+<p>Started GET “/favicon.ico” for ::1 at 2025-04-24 07:47:27 +0300</p>
+
+<p>ActionController::RoutingError (No route matches [GET] “/favicon.ico”):</p>
+
+</main>
+

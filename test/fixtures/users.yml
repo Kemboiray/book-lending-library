@@ -1,9 +1,17 @@
 <% password_digest = BCrypt::Password.create("password") %>
 
-one:
-  email_address: one@example.com
+admin:
+  id: 1
+  email_address: admin@library.com
+  password_digest: <%= password_digest %>
+  role: admin
+
+member1:
+  id: 2
+  email_address: member1@library.com
   password_digest: <%= password_digest %>
 
-two:
-  email_address: two@example.com
+member2:
+  id: 3
+  email_address: member2@library.com
   password_digest: <%= password_digest %>

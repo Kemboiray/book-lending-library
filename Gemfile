@@ -66,3 +66,5 @@ group :test do
 end
 
 gem "erb-formatter", "~> 0.7.3", group: :development, require: false
+
+gem "pundit", "~> 2.5"
