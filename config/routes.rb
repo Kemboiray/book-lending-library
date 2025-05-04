@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  resources :borrowings
   resources :books
   resource :session
   resources :passwords, param: :token
