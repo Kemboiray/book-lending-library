@@ -11,6 +11,10 @@ class Book < ApplicationRecord
 
   before_validation :normalize_isbn
 
+  def available?
+    inventory_count > 0
+  end
+
   private
 
   def normalize_isbn
