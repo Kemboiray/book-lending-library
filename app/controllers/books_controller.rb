@@ -1,5 +1,5 @@
 class BooksController < ApplicationController
-  before_action :set_book, only: %i[ show edit update destroy ]
+  before_action :set_book, only: %i[ show edit update destroy borrow ]
 
   # GET /books or /books.json
   def index
@@ -57,6 +57,19 @@ class BooksController < ApplicationController
     end
   end
 
+  def borrow
+    borrowing = Borrowing.new user: Current.user, book: @book
+    respond_to do |format|
+      if borrowing.save
+        format.html { redirect_to borrowings_path, notice: "Borrowing record was successfully created." }
+      else
+        alert_message = borrowing.errors.full_messages.first || "Borrowing record could not be created."
+        format.html { redirect_to @book, alert: alert_message }
+        format.json { render json: borrowing.errors, status: :unprocessable_entity }
+      end
+    end
+  end
+
   private
     # Use callbacks to share common setup or constraints between actions.
     def set_book
@@ -65,6 +78,6 @@ class BooksController < ApplicationController
 
     # Only allow a list of trusted parameters through.
     def book_params
-      params.expect(book: [ :title, :author, :isbn, :description ])
+      params.expect(book: [ :title, :author, :isbn, :description, :inventory_count ])
     end
 end

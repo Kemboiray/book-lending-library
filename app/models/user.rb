@@ -9,5 +9,5 @@ class User < ApplicationRecord
   has_many :borrowings, dependent: :restrict_with_error
   has_many :borrowed_books, through: :borrowings, source: :book
 
-  validates :email, presence: true, uniqueness: true, format: { with: URI::MailTo::EMAIL_REGEXP }
+  validates :email_address, presence: true, uniqueness: true, format: { with: URI::MailTo::EMAIL_REGEXP }
 end

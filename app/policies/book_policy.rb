@@ -13,6 +13,10 @@ class BookPolicy < ApplicationPolicy
     true
   end
 
+  def borrow?
+    user&.member?
+  end
+
   def create?
     user&.admin?
   end

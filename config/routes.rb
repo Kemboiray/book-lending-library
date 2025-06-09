@@ -1,5 +1,14 @@
 Rails.application.routes.draw do
-  resources :books
+  resources(:borrowings, only: [ :index ]) do
+    member do
+      put "return"
+    end
+  end
+  resources :books do
+    member do
+      post "borrow"
+    end
+  end
   resource :session
   resources :passwords, param: :token
 
@@ -14,5 +23,5 @@ Rails.application.routes.draw do
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
   # Defines the root path route ("/")
-  root "books#index"
+  root "home#redirect_root"
 end

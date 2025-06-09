@@ -13,6 +13,7 @@ class Borrowing < ApplicationRecord
 
   validates :borrowed_at, :due_date, presence: true
   validate :book_must_be_available, on: :create
+  validate :no_active_borrowing, on: :create
 
   private
 
@@ -31,6 +32,13 @@ class Borrowing < ApplicationRecord
   def book_must_be_available
     if not book.available?
       errors.add(:book, "is out of stock")
+    end
+  end
+
+  def no_active_borrowing
+    active_user_ids = book.borrowings.active.map { |borrowing| borrowing.user_id }
+    if active_user_ids.include? user.id
+      errors.add(:base, "You have an active borrowing for #{book.title}")
     end
   end
 
