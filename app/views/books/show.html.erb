@@ -23,29 +23,29 @@
   <%= render @book %>
 
   <% if policy(@book).update? %>
-    <%= link_to "Edit this book",
+    <%= link_to "Edit",
     edit_book_path(@book),
     class:
-      "w-full sm:w-auto text-center rounded-md px-3.5 py-2.5 bg-gray-100 hover:bg-gray-50 inline-block font-medium" %>
+      "min-w-28 sm:w-auto text-center rounded-md px-3.5 py-2.5 bg-gray-100 hover:bg-gray-50 inline-block font-medium" %>
   <% end %>
-  <%= link_to "Back to books",
+  <%= link_to "Back",
   books_path,
   class:
-    "w-full sm:w-auto text-center mt-2 sm:mt-0 sm:ml-2 rounded-md px-3.5 py-2.5 bg-gray-100 hover:bg-gray-50 inline-block font-medium" %>
+    "min-w-28 sm:w-auto text-center #{policy(@book).update? ? "mt-2 sm:mt-0 sm:ml-2" : ""} rounded-md px-3.5 py-2.5 bg-gray-100 hover:bg-gray-50 inline-block font-medium" %>
   <% if policy(@book).borrow? %>
-    <%= button_to "Borrow this book",
+    <%= button_to "Borrow",
     borrow_book_path(@book.id),
     form_class: "sm:inline-block mt-2 sm:mt-0 sm:ml-2",
     class:
-      "w-full rounded-md px-3.5 py-2.5 text-white bg-blue-600 hover:bg-blue-500 font-medium cursor-pointer" %>
+      "min-w-28 rounded-md px-3.5 py-2.5 text-white bg-blue-600 hover:bg-blue-500 font-medium cursor-pointer" %>
   <% end %>
   <% if policy(@book).destroy? %>
-    <%= button_to "Destroy this book",
+    <%= button_to "Delete",
     @book,
     method: :delete,
     form_class: "sm:inline-block mt-2 sm:mt-0 sm:ml-2",
     class:
-      "w-full rounded-md px-3.5 py-2.5 text-white bg-red-600 hover:bg-red-500 font-medium cursor-pointer",
+      "min-w-28 rounded-md px-3.5 py-2.5 text-white bg-red-600 hover:bg-red-500 font-medium cursor-pointer",
     data: {
       turbo_confirm: "Are you sure?",
     } %>
