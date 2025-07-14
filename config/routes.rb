@@ -1,13 +1,16 @@
 Rails.application.routes.draw do
   resources(:borrowings, only: [ :index ]) do
     member do
-      put "return"
+      put "clear"
     end
   end
   resources :books do
     member do
       post "borrow"
     end
+  end
+  resources(:users, only: [ :index ]) do
+    get "borrowings"
   end
   resource :session
   resources :passwords, param: :token

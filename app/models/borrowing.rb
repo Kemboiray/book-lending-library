@@ -15,6 +15,10 @@ class Borrowing < ApplicationRecord
   validate :book_must_be_available, on: :create
   validate :no_active_borrowing, on: :create
 
+  def overdue?
+    self.returned_at.nil? && Time.now > self.due_date
+  end
+
   private
 
   def set_default_due_date

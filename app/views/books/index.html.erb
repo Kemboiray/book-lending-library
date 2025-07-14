@@ -24,11 +24,12 @@
     <% if @books.any? %>
       <% @books.each do |book| %>
         <div
+          id="<%= dom_id book %>"
           class="
             flex flex-col sm:flex-row justify-between items-center pb-5 sm:pb-0
           "
         >
-          <div id="<%= dom_id book %>" class="w-full sm:w-auto my-5 space-y-5">
+          <div class="w-full sm:w-auto my-5 space-y-5">
             <div>
               <strong class="block font-medium mb-1"><%= book.title %></strong>
             </div>

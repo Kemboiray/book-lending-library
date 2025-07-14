@@ -8,18 +8,16 @@ if expand('%') == '' && !&modified && line('$') <= 1 && getline(1) == ''
   let s:wipebuf = bufnr('%')
 endif
 let s:shortmess_save = &shortmess
-if &shortmess =~ 'A'
-  set shortmess=aoOA
-else
-  set shortmess=aoO
-endif
-badd +21 ~/Projects/book-lending-library/app/models/book.rb
-badd +61 ~/Projects/book-lending-library/app/views/books/_form.html.erb
-badd +1 ~/Projects/book-lending-library/app/views/books/new.html.erb
-badd +16 ~/Projects/book-lending-library/app/helpers/books_helper.rb
+set shortmess+=aoO
+badd +1 ~/Projects/book-lending-library/config/routes.rb
+badd +35 ~/Projects/book-lending-library/app/controllers/books_controller.rb
+badd +1 ~/Projects/book-lending-library/app/controllers/home_controller.rb
+badd +1 ~/Projects/book-lending-library/app/controllers/borrowings_controller.rb
+badd +6 ~/Projects/book-lending-library/app/views/users/borrowings.html.erb
 argglobal
 %argdel
-edit ~/Projects/book-lending-library/app/helpers/books_helper.rb
+$argadd Gemfile
+edit ~/Projects/book-lending-library/app/views/users/borrowings.html.erb
 wincmd t
 let s:save_winminheight = &winminheight
 let s:save_winminwidth = &winminwidth
@@ -28,7 +26,7 @@ set winheight=1
 set winminwidth=0
 set winwidth=1
 argglobal
-balt ~/Projects/book-lending-library/app/views/books/_form.html.erb
+balt ~/Projects/book-lending-library/app/controllers/borrowings_controller.rb
 setlocal foldmethod=expr
 setlocal foldexpr=v:lua.require'lazyvim.util'.ui.foldexpr()
 setlocal foldmarker={{{,}}}
@@ -37,22 +35,12 @@ setlocal foldlevel=99
 setlocal foldminlines=1
 setlocal foldnestmax=20
 setlocal foldenable
-1
-sil! normal! zo
-6
-sil! normal! zo
-12
-sil! normal! zo
-15
-sil! normal! zo
-24
-sil! normal! zo
-let s:l = 16 - ((15 * winheight(0) + 20) / 41)
+let s:l = 6 - ((5 * winheight(0) + 20) / 41)
 if s:l < 1 | let s:l = 1 | endif
 keepjumps exe s:l
 normal! zt
-keepjumps 16
-normal! 02|
+keepjumps 6
+normal! 0
 tabnext 1
 if exists('s:wipebuf') && len(win_findbuf(s:wipebuf)) == 0 && getbufvar(s:wipebuf, '&buftype') isnot# 'terminal'
   silent exe 'bwipe ' . s:wipebuf
