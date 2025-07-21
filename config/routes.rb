@@ -9,9 +9,11 @@ Rails.application.routes.draw do
       post "borrow"
     end
   end
+  resources :users, only: [ :new, :create ]
   resources(:users, only: [ :index ]) do
     get "borrowings"
   end
+  get "borrowings/search", to: "borrowings#search"
   resource :session
   resources :passwords, param: :token
 
@@ -26,5 +28,5 @@ Rails.application.routes.draw do
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
   # Defines the root path route ("/")
-  root "home#redirect_root"
+  root "home#root"
 end

@@ -1,7 +1,7 @@
 class HomeController < ApplicationController
-  def redirect_root
+  def root
     if Current.user&.admin?
-      redirect_to users_path
+      render "home/admin"
     else
       redirect_to borrowings_path
     end

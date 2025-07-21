@@ -37,7 +37,7 @@
       </div>
       <%= Current.user&.role if authenticated? %>
       <%= unless authenticated?
-        link_to("Sign up", new_session_path, class: "text-gray-700 hover:underline")
+        link_to("Sign up", new_user_path, class: "text-gray-700 hover:underline")
       end %>
     </nav>
     <main class="container mx-auto mt-14 px-5 flex">
