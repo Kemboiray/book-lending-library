@@ -10,7 +10,7 @@ class BorrowingPolicy < ApplicationPolicy
   end
 
   def update?
-    user&.admin?
+    user.admin?
   end
 
   def clear?

@@ -1,4 +1,6 @@
 class UsersController < ApplicationController
+  allow_unauthenticated_access only: [ :new, :create ]
+
   def index
     @users = authorize User.member
   end
@@ -7,8 +9,6 @@ class UsersController < ApplicationController
     user = authorize User.find(params.expect(:user_id))
     @borrowings = user.borrowings.active
   end
-
-  allow_unauthenticated_access
 
   def new
     @user = User.new

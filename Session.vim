@@ -9,13 +9,22 @@ if expand('%') == '' && !&modified && line('$') <= 1 && getline(1) == ''
 endif
 let s:shortmess_save = &shortmess
 set shortmess+=aoO
-badd +24 ~/Projects/book-lending-library/app/controllers/borrowings_controller.rb
-badd +1 ~/Projects/book-lending-library/app/views/borrowings/index.html.erb
-badd +1 ~/Projects/book-lending-library/app/views/users/borrowings.html.erb
-badd +36 ~/Projects/book-lending-library/app/controllers/books_controller.rb
+badd +0 ~/Projects/book-lending-library/app/controllers/books_controller.rb
+badd +0 ~/Projects/book-lending-library/app/controllers/borrowings_controller.rb
+badd +0 ~/Projects/book-lending-library/app/controllers/home_controller.rb
+badd +0 ~/Projects/book-lending-library/app/controllers/passwords_controller.rb
+badd +0 ~/Projects/book-lending-library/app/controllers/sessions_controller.rb
+badd +3 ~/Projects/book-lending-library/app/controllers/users_controller.rb
 argglobal
 %argdel
-edit ~/Projects/book-lending-library/app/controllers/borrowings_controller.rb
+$argadd ~/Projects/book-lending-library/app/controllers/application_controller.rb
+$argadd ~/Projects/book-lending-library/app/controllers/books_controller.rb
+$argadd ~/Projects/book-lending-library/app/controllers/borrowings_controller.rb
+$argadd ~/Projects/book-lending-library/app/controllers/home_controller.rb
+$argadd ~/Projects/book-lending-library/app/controllers/passwords_controller.rb
+$argadd ~/Projects/book-lending-library/app/controllers/sessions_controller.rb
+$argadd ~/Projects/book-lending-library/app/controllers/users_controller.rb
+edit ~/Projects/book-lending-library/app/controllers/users_controller.rb
 wincmd t
 let s:save_winminheight = &winminheight
 let s:save_winminwidth = &winminwidth
@@ -24,7 +33,10 @@ set winheight=1
 set winminwidth=0
 set winwidth=1
 argglobal
-balt ~/Projects/book-lending-library/app/controllers/books_controller.rb
+if bufexists(fnamemodify("~/Projects/book-lending-library/app/controllers/users_controller.rb", ":p")) | buffer ~/Projects/book-lending-library/app/controllers/users_controller.rb | else | edit ~/Projects/book-lending-library/app/controllers/users_controller.rb | endif
+if &buftype ==# 'terminal'
+  silent file ~/Projects/book-lending-library/app/controllers/users_controller.rb
+endif
 setlocal foldmethod=expr
 setlocal foldexpr=v:lua.require'lazyvim.util'.ui.foldexpr()
 setlocal foldmarker={{{,}}}
@@ -33,18 +45,12 @@ setlocal foldlevel=99
 setlocal foldminlines=1
 setlocal foldnestmax=20
 setlocal foldenable
-1
-sil! normal! zo
-12
-sil! normal! zo
-13
-sil! normal! zo
-let s:l = 24 - ((23 * winheight(0) + 20) / 40)
+let s:l = 3 - ((2 * winheight(0) + 20) / 40)
 if s:l < 1 | let s:l = 1 | endif
 keepjumps exe s:l
 normal! zt
-keepjumps 24
-normal! 03|
+keepjumps 3
+normal! 0
 tabnext 1
 if exists('s:wipebuf') && len(win_findbuf(s:wipebuf)) == 0 && getbufvar(s:wipebuf, '&buftype') isnot# 'terminal'
   silent exe 'bwipe ' . s:wipebuf
