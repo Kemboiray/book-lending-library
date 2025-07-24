@@ -6,7 +6,8 @@ class UsersController < ApplicationController
   end
 
   def borrowings
-    user = authorize User.find(params.expect(:user_id))
+    user = User.find(params.expect(:user_id))
+    authorize user
     @borrowings = user.borrowings.active
   end
 

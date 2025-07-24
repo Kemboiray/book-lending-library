@@ -49,11 +49,15 @@ class BooksController < ApplicationController
 
   # DELETE /books/1 or /books/1.json
   def destroy
-    @book.destroy!
-
     respond_to do |format|
-      format.html { redirect_to books_path, status: :see_other, notice: "Book was successfully destroyed." }
-      format.json { head :no_content }
+      if @book.destroy
+        format.html { redirect_to books_path, status: :see_other, notice: "Book record was successfully destroyed." }
+        format.json { head :no_content }
+      else
+        alert_message = @book.errors.full_messages.first || "Book record could not be destroyed."
+        format.html { redirect_to @book, alert: alert_message }
+        format.json { render json: borrowing.errors, status: :unprocessable_entity }
+      end
     end
   end
 
