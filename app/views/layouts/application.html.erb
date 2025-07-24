@@ -27,12 +27,13 @@
       <div class="flex gap-5">
         <%= link_to("Home", root_path, class: "text-gray-700 hover:underline") %>
         <%= if authenticated?
-          button_to(
-            "Log out",
-            session_path,
-            class: "text-gray-700 hover:underline",
-            method: :delete,
-          )
+          link_to("Books", books_path, class: "text-gray-700 hover:underline")
+        end %>
+        <%= if authenticated?
+          button_to "Log out",
+          session_path,
+          class: "text-gray-700 hover:underline",
+          method: :delete
         end %>
       </div>
       <%= Current.user&.role if authenticated? %>

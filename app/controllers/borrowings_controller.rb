@@ -10,9 +10,9 @@ class BorrowingsController < ApplicationController
   end
 
   def search
+    authorize User
     user = User.find_by(email_address: params.expect(:email_address))
     if user and user.member?
-      # authorize user
       redirect_to user_borrowings_path(user)
     else
       redirect_to root_path, alert: "Could not find a user matching the provided email address :("

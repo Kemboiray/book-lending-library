@@ -10,9 +10,7 @@ Rails.application.routes.draw do
     end
   end
   resources :users, only: [ :new, :create ]
-  resources(:users, only: [ :index ]) do
-    get "borrowings"
-  end
+  get "users/:user_id/borrowings", to: "users#borrowings", as: "user_borrowings"
   get "borrowings/search", to: "borrowings#search"
   resource :session
   resources :passwords, param: :token
