@@ -4,12 +4,22 @@ one:
   id: 1
   title: Book One
   author: Author One
-  isbn: ISBN1
+  isbn: "9780321125217"
   description: Description one
+  inventory_count: 5
 
 two:
   id: 2
   title: Book Two
   author: Author Two
-  isbn: ISBN2
+  isbn: "9780134685991"
   description: Description two
+  inventory_count: 3
+
+three:
+  id: 3
+  title: Book Three
+  author: Author Three
+  isbn: "9780596009205"
+  description: Description three
+  inventory_count: 2

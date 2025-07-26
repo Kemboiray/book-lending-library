@@ -2,7 +2,8 @@ require "application_system_test_case"
 
 class BooksTest < ApplicationSystemTestCase
   setup do
-    @book = books(:one)
+    @book = books(:three)
+    sign_in_as(users(:admin))
   end
 
   test "visiting the index" do
@@ -16,7 +17,7 @@ class BooksTest < ApplicationSystemTestCase
 
     fill_in "Author", with: @book.author
     fill_in "Description", with: @book.description
-    fill_in "Isbn", with: @book.isbn
+    fill_in "Isbn", with: "9781234567897"  # Use a unique valid ISBN-13
     fill_in "Title", with: @book.title
     click_on "Create Book"
 
@@ -26,7 +27,7 @@ class BooksTest < ApplicationSystemTestCase
 
   test "should update Book" do
     visit book_url(@book)
-    click_on "Edit this book", match: :first
+    click_on "Edit", match: :first
 
     fill_in "Author", with: @book.author
     fill_in "Description", with: @book.description
@@ -40,8 +41,8 @@ class BooksTest < ApplicationSystemTestCase
 
   test "should destroy Book" do
     visit book_url(@book)
-    accept_confirm { click_on "Destroy this book", match: :first }
+    accept_confirm { click_on "Delete", match: :first }
 
-    assert_text "Book was successfully destroyed"
+    assert_text "Book record was successfully destroyed"
   end
 end

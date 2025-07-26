@@ -13,3 +13,13 @@ module ActiveSupport
     # Add more helper methods to be used by all tests here...
   end
 end
+
+class ActionDispatch::IntegrationTest
+  private
+
+  def sign_in_as(user)
+    # Use the login form to authenticate
+    post session_url, params: { email_address: user.email_address, password: "password" }
+    follow_redirect!
+  end
+end
