@@ -2,7 +2,7 @@ services:
   db:
     image: postgres:15
     environment:
-      POSTGRES_DB: myapp_development
+      POSTGRES_DB: bll_development
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: password
     ports:
