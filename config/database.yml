@@ -9,14 +9,14 @@ default: &default
 
 development:
   <<: *default
-  database: bll_development
+  database: <%= ENV.fetch("DB_NAME") { "bll_development" } %>
 
 test:
   <<: *default
-  database: bll_test
+  database: <%= ENV.fetch("DB_NAME") { "bll_test" } %>
 
 production:
   <<: *default
-  database: bll_production
-  username: bll
-  password: <%= ENV["BLL_DATABASE_PASSWORD"] %>
+  database: <%= ENV.fetch("DB_NAME") { "bll_production" } %>
+  username: <%= ENV.fetch("DB_USERNAME") { "postgres" } %>
+  password: <%= ENV["DB_PASSWORD"] %>

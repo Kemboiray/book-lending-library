@@ -1,12 +1,12 @@
 services:
   db:
-    image: postgres:15
+    image: postgres:${POSTGRES_VERSION:-15}
     environment:
-      POSTGRES_DB: bll_development
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: password
+      POSTGRES_DB: ${DB_NAME:-bll_development}
+      POSTGRES_USER: ${DB_USERNAME:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-password}
     ports:
-      - "5432:5432"
+      - "${DB_PORT:-5432}:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
 
