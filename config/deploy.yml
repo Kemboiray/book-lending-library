@@ -51,6 +51,7 @@ env:
     # Match this to any external database server to configure Active Record correctly
     # Use book_lending_library-db for a db accessory server on same machine via local kamal docker network.
     # DB_HOST: book_lending_library-db
+    POSTGRES_DB: bll_production
 
     # Log everything from Rails
     # RAILS_LOG_LEVEL: debug
@@ -119,9 +120,8 @@ accessories:
     host: 35.228.130.219
     port: "127.0.0.1:5432:5432"
     env:
-      clear:
-        POSTGRES_DB: bll_production
-        POSTGRES_USER: postgres
+      POSTGRES_DB: bll_production
+      POSTGRES_USER: postgres
       secret:
         - POSTGRES_PASSWORD
     directories:
