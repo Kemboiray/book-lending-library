@@ -124,5 +124,5 @@ accessories:
         POSTGRES_USER: postgres
       secret:
         - POSTGRES_PASSWORD
-    volumes:
-      - /var/lib/postgresql/data:/var/lib/postgresql/data
+    directories:
+      - postgres_data:/var/lib/postgresql/data
