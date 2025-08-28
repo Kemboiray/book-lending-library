@@ -50,7 +50,7 @@ env:
 
     # Match this to any external database server to configure Active Record correctly
     # Use book_lending_library-db for a db accessory server on same machine via local kamal docker network.
-    DB_HOST: book_lending_library-db
+    # DB_HOST: book_lending_library-db
 
     # Log everything from Rails
     # RAILS_LOG_LEVEL: debug
